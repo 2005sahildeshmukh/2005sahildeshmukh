@@ -1,16 +1,18 @@
-# Sahil Deshmukh
+![Illustrated engineer holding a glowing neural network](./sahil-cover.png)
 
-**AI/ML Engineer · Mumbai, India**
+![Sahil Deshmukh, AI/ML Engineer. Four-time hackathon winner and eight-time finalist.](./sahil-title.svg)
 
-I study AI and Data Science at VESIT, where I also worked as an Agentic AI intern. I build systems that help people inspect the evidence behind a decision, from the clause that flags a deal risk to the transactions that send a bank account for review.
+[Featured projects](#featured-projects) · [Hackathons](#hackathons) · [Repository guide](#repository-guide) · [LinkedIn](https://www.linkedin.com/in/sahildeshmukh2005)
 
-## Selected projects
+I’m Sahil, an AI/ML engineer in Mumbai. I study AI and Data Science at VESIT, where I spent three months as an Agentic AI intern. I like building tools that let people check a model’s work, whether that means reading the clause behind a deal risk or tracing the transactions behind a fraud alert.
+
+## Featured projects
 
 | Project | What I built |
 | --- | --- |
-| **MergerMind AI** | A local AI workspace for M&A due diligence. Reviewers can search deal documents, retrieve relevant clauses, and flag risks while keeping sensitive documents on their own infrastructure. |
-| **[MuleGuard (Trinetra)](https://github.com/Hardik182005/BOI_hackathon)** | With Team Kryptonite, I built a mule-account detection system combining XGBoost, conformal verification, and Isolation Forest. Analysts review flagged accounts, and restrictions require a second approval. |
-| **[SENTINEL](https://github.com/2005sahildeshmukh/SENTINEL-Real-Time-AI-Powered-Multi-Camera-Surveillance-Threat-Detection-Platform)** | A computer vision platform for monitoring multiple camera feeds and flagging potential safety incidents for review. |
+| **MergerMind AI** | A private workspace for M&A due diligence. Reviewers search deal documents with local language models and retrieve the clauses behind flagged risks. My team pitched MergerMind AI at IIM Bangalore’s Pitcher Perfect competition. |
+| **[MuleGuard (Trinetra)](https://github.com/Hardik182005/BOI_hackathon)** | With Team Kryptonite, I built a mule-account detection system that combines XGBoost, conformal verification and Isolation Forest. Bank analysts can review the evidence for a flag before a second reviewer approves restrictions. |
+| **[SENTINEL](https://github.com/2005sahildeshmukh/SENTINEL-Real-Time-AI-Powered-Multi-Camera-Surveillance-Threat-Detection-Platform)** | A computer vision platform that monitors multiple camera feeds and flags potential safety incidents for review. |
 
 ## Hackathons
 
@@ -34,4 +36,4 @@ I study AI and Data Science at VESIT, where I also worked as an Agentic AI inter
 | Data analysis and model evaluation | [COVID-19 dataset analysis](https://github.com/2005sahildeshmukh/Covid-19-Dataset-Analysis) · [Linear discriminant analysis](https://github.com/2005sahildeshmukh/Linear-Discriminant-Analysis-LDA-Algorithm) · [PCA and t-SNE](https://github.com/2005sahildeshmukh/Implement_Dimensionality_Reduction_using_PCA_and_t_SNE) · [Cross-validation and the bias–variance trade-off](https://github.com/2005sahildeshmukh/Model-evaluation-and-cross-validation-with-bias-variance-analysis.) |
 | Forks | [V-SAFE World](https://github.com/2005sahildeshmukh/v-safe-world) · [BookMySlot](https://github.com/2005sahildeshmukh/BookMySlot) |
 
-[Find me on LinkedIn](https://www.linkedin.com/in/sahildeshmukh2005)
+[Browse all repositories](https://github.com/2005sahildeshmukh?tab=repositories)
