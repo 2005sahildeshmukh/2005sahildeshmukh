@@ -1,6 +1,6 @@
 ![Illustrated engineer holding a glowing neural network](./sahil-cover.png)
 
-![Sahil Deshmukh, AI/ML Engineer. Four-time hackathon winner and eight-time finalist.](./sahil-title.svg)
+![Sahil Deshmukh, AI/ML Engineer. 2× National Hackathon Winner · 7× Hackathon Finalist.](./sahil-title.svg)
 
 [Featured projects](#featured-projects) · [Hackathons](#hackathons) · [Repository guide](#repository-guide) · [LinkedIn](https://www.linkedin.com/in/sahildeshmukh2005)
 
