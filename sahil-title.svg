@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 286" role="img" aria-labelledby="title desc">
 <title id="title">Sahil Deshmukh — AI/ML Engineer</title>
-<desc id="desc">Four hackathon wins, eight finalist appearances. Local language models, fraud detection and computer vision.</desc>
+<desc id="desc">Two national hackathon wins and seven finalist appearances. Local language models, fraud detection and computer vision.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2=".35" gradientUnits="objectBoundingBox"><stop stop-color="#071a31"/><stop offset="1" stop-color="#17112f"/></linearGradient>
   <linearGradient id="accent"><stop stop-color="#63edf9"/><stop offset=".55" stop-color="#77b8ff"/><stop offset="1" stop-color="#c6a9ff"/></linearGradient>
@@ -10,5 +10,5 @@
 </defs>
 <rect width="1080" height="286" rx="18" fill="url(#bg)"/><rect width="1080" height="286" rx="18" fill="url(#grid)"/>
 <g transform="translate(149 143)"><circle r="99" fill="#081729" stroke="#284363"/><circle class="orbit" r="91" fill="none" stroke="url(#accent)" stroke-width="3" stroke-dasharray="139 18 4 9 80 36"/><circle r="80" fill="none" stroke="#345778" stroke-dasharray="2 7"/><use href="#network"/><g fill="#82edfa"><circle cx="-63" cy="-31" r="5"/><circle cx="-12" cy="-57" r="5"/><circle cx="45" cy="-34" r="6"/><circle cx="63" cy="20" r="4"/><circle cx="12" cy="56" r="5"/><circle cx="-49" cy="41" r="4"/></g><circle class="pulse" r="8" fill="#c6abff"/></g>
-<g font-family="Segoe UI,Arial,sans-serif"><text x="293" y="58" fill="#bfd4ec" font-size="21" font-weight="600" letter-spacing="4">SAHIL DESHMUKH</text><text x="289" y="128" fill="url(#accent)" font-size="70" font-weight="750">AI/ML Engineer</text><text x="294" y="167" fill="#d8e3f6" font-size="22">Local LLMs  ·  Fraud detection  ·  Computer vision</text><path d="M294 193H997" stroke="#39415d"/><text x="293" y="238" fill="#7ee9ee" font-size="28" font-weight="700">4×</text><text x="341" y="237" fill="#deebf5" font-size="21">Hackathon winner</text><text x="595" y="238" fill="#c9adff" font-size="28" font-weight="700">8×</text><text x="645" y="237" fill="#deebf5" font-size="21">Hackathon finalist</text></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="293" y="58" fill="#bfd4ec" font-size="21" font-weight="600" letter-spacing="4">SAHIL DESHMUKH</text><text x="289" y="128" fill="url(#accent)" font-size="70" font-weight="750">AI/ML Engineer</text><text x="294" y="167" fill="#d8e3f6" font-size="22">Local LLMs  ·  Fraud detection  ·  Computer vision</text><path d="M294 193H997" stroke="#39415d"/><text x="293" y="238" fill="#7ee9ee" font-size="28" font-weight="700">2×</text><text x="341" y="237" fill="#deebf5" font-size="21">National hackathon winner</text><text x="657" y="238" fill="#c9adff" font-size="28" font-weight="700">7×</text><text x="707" y="237" fill="#deebf5" font-size="21">Hackathon finalist</text></g>
 </svg>
